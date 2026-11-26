@@ -43,14 +43,18 @@ We invite original research papers and experience reports on topics including, b
 ---
 
 # Program
-TBA
 [Program on SCA Website](https://sca27.sc-asia.org/programme/#confirmed-workshops)
 
+More details about the agenda will be announced after the peer-review phase.
+
 ---
 ---
 
-# Registration
+# Registration & Logistics
 [Registration](https://sca27.sc-asia.org/register/)
+[Logistics PDF](assets/logistics.pdf)
+
+
 
 ---
 ---
@@ -76,7 +80,7 @@ We will follow the SCA's workshop timeline as well as peer-review practices to p
 
 ## Workshop Co-chairs
 - Amir Raoofy, Leibniz Supercomputing Centre, Munich, Germany (amir.raoofy@tum.de)
-- Richard Vuduc,  Georgia Tech, USA (richie@cc.gatech.edu)
+- Richard Vuduc, Georgia Tech, USA (richie@cc.gatech.edu)
 
 ## Program Committee
 - Dominik, Huber, TU Munich
