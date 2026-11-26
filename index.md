@@ -50,9 +50,9 @@ More details about the agenda will be announced after the peer-review phase.
 ---
 ---
 
-# Registration & Logistics
+# Registration
 [Registration](https://sca27.sc-asia.org/register/)
-[Logistics PDF](assets/logistics.pdf)
+
 
 
 
