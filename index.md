@@ -36,14 +36,21 @@ We invite original research papers and experience reports on topics including, b
 ---
 ---
 
+# Submission
+[Link for Submission](https://ssl.linklings.net/conferences/SCAsia/)
+
+---
+---
+
 # Program
 TBA
+[Program on SCA Website](https://sca27.sc-asia.org/programme/#confirmed-workshops)
 
 ---
 ---
 
 # Registration
-TBA
+[Registration](https://sca27.sc-asia.org/register/)
 
 ---
 ---
@@ -55,12 +62,6 @@ Paper Submission Due: 8 December 2026 (AoE)
 Notice of Paper Acceptance: 22 December 2026 (AoE)
 
 Camera-ready Paper Due: 8 January 2027 (AoE)
-
----
----
-
-# Submission
-TBA
 
 ---
 ---
