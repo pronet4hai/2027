@@ -43,7 +43,7 @@ We invite original research papers and experience reports on topics including, b
 ---
 
 # Program
-[Program on SCA Website](https://sca27.sc-asia.org/programme/#confirmed-workshops)
+[Program on SCA Website](https://sca27.sc-asia.org/programme/)
 
 More details about the agenda will be announced after the peer-review phase.
 
