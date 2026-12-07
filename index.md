@@ -63,7 +63,7 @@ More details about the agenda will be announced after the peer-review phase.
 
 Paper Submission Due (Extended): 4 January 2027 (AoE)
 
-Notice of Paper Acceptance: 13 January 2026 (AoE)
+Notice of Paper Acceptance: 13 January 2027 (AoE)
 
 Camera-ready Paper Due: 31 January 2027 (AoE)
 
