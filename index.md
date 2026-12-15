@@ -1,6 +1,6 @@
 ![SCA 2027 Logo](/assets/sca-logo-1.png)
 
-# First Workshop on Open, Programmable, and Emerging Networking Technologies for HPC and AI (OPENET4HAI)
+# First Workshop on Open, Programmable, and Emerging Networking Technologies for HPC and AI (PRONET4HAI)
 
 # Overview
 The rapid evolution of HPC and AI systems is driving innovation across the entire communication stack, from networking hardware and programmable data and control planes to communication libraries, collective communication frameworks, runtime systems, and application-level communication optimization. Emerging smart network devices provide new opportunities across the entire stack for HPC and AI infrastructures.
