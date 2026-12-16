@@ -39,6 +39,9 @@ We invite original research papers and experience reports on topics including, b
 # Submission
 [Link for Submission](https://ssl.linklings.net/conferences/SCAsia/)
 
+- Full papers: no more than 18 pages (including figures and references) 
+- Short paper: no more than 10 pages (including figures and references)
+- ACM Proceedings Style (follow SCA submission guidelines: https://sca27.sc-asia.org/submit/call-for-papers/)
 ---
 ---
 
